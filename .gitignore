@@ -1,0 +1,42 @@
+# Java / Jakarta EE
+*.class
+*.iml
+
+# Build outputs
+/target/
+/build/
+/out/
+
+# IDE configs
+/.idea/
+/.vscode/
+/.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Archives (generated)
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.swp
+~$*
+
+# Tomcat/Server local drops (adjust if you do want to track)
+*.pid
+catalina.out
+
+# Node/npm (if any front-end tooling is added later)
+node_modules/
